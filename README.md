@@ -1,7 +1,8 @@
-# NeetCode 45 Core Skills Solutions in C
+# neetcode-coreskills
 
-![NeetCode](https://img.shields.io/badge/NeetCode-45%20Core%20Skills-orange)
-![C Language](https://img.shields.io/badge/Language-C-blue.svg)
+NeetCode's 45 core-skills problems solved in C.
+
+`practice` · [bok1c4.com](https://bok1c4.com)
 
 ## Overview
 
